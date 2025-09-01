@@ -1,0 +1,28 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="#059669"/>
+  
+  <!-- Tent structure -->
+  <path d="M128 384L256 128L384 384H128Z" fill="#065F46" stroke="#10B981" stroke-width="4"/>
+  
+  <!-- Tent door -->
+  <path d="M240 384V280C240 271.163 247.163 264 256 264C264.837 264 272 271.163 272 280V384" fill="#047857"/>
+  
+  <!-- Cannabis leaf -->
+  <g transform="translate(256, 200)">
+    <!-- Main leaf structure -->
+    <path d="M0 40L-8 20L-12 0L-8 -20L0 -40L8 -20L12 0L8 20L0 40Z" fill="#10B981"/>
+    <path d="M-20 20L-28 8L-24 -8L-12 -16L0 -8L12 -16L24 -8L28 8L20 20L8 16L0 20L-8 16L-20 20Z" fill="#10B981"/>
+    
+    <!-- Leaf details -->
+    <path d="M0 -40L0 40" stroke="#065F46" stroke-width="2"/>
+    <path d="M-12 -16L0 0L12 -16" stroke="#065F46" stroke-width="1"/>
+    <path d="M-24 -8L0 0L24 -8" stroke="#065F46" stroke-width="1"/>
+  </g>
+  
+  <!-- Tent zipper -->
+  <line x1="256" y1="264" x2="256" y2="384" stroke="#34D399" stroke-width="2"/>
+  
+  <!-- Ground line -->
+  <line x1="100" y1="384" x2="412" y2="384" stroke="#065F46" stroke-width="6"/>
+</svg>
